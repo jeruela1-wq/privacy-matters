@@ -1,41 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Basic page setup -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Matters</title>
+    <title>Privacy Matters | Home</title>
+    <!-- Link to our external CSS file (no inline or internal styles allowed) -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- HEADER: Site title + Navigation bar -->
     <header>
-        <div class="logo">
-            <span>Privacy Matters</span>
-        </div>
+        <div class="site-title">Privacy Matters</div>
         <nav>
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="content.html">Understanding Data Privacy</a></li>
                 <li><a href="tips.html">Protect Your Privacy</a></li>
             </ul>
         </nav>
     </header>
 
+    <!-- MAIN CONTENT -->
     <main>
+
+        <!-- Hero / Welcome Section -->
         <section class="hero">
             <div class="container">
-                <h1>Privacy Matters</h1>
-                <p class="tagline">Your Information. Your Responsibility.</p>
-                <a href="content.html" class="btn">Learn More</a>
+                <h1>Your Information. Your Responsibility.</h1>
+                <p>A student-made guide to understanding and protecting your data privacy in the digital environment.</p>
             </div>
         </section>
 
+        <!-- Introduction -->
         <section class="intro">
             <div class="container">
-                <h2>Welcome to Privacy Matters</h2>
-                <p>In today's digital age, our personal information is more valuable than ever. From social media posts to online shopping, we constantly share data about ourselves. But do you know who has access to your information and how it's being used?</p>
-                <p>This website will help you understand the fundamentals of data privacy, recognize common online risks, and learn practical tips to protect your personal information. Your data privacy is in your hands.</p>
+                <h2>Welcome</h2>
+                <p>Every time you browse the web, post on social media, download an app, or make an online purchase, your personal information is being collected and processed. Most of us do this without thinking about who sees our data, what they do with it, or how it is kept safe.</p>
+                <p><strong>Privacy Matters</strong> is a small educational website we built for our IT 111 final project. It explains the basics of data privacy in simple language, shows you where your information is at risk, and gives you practical tips you can start using today. No technical background needed — just a willingness to be more careful online.</p>
             </div>
         </section>
+
+        <!-- What is Data Privacy? (short overview) -->
+        <section class="info-box">
+            <div class="container">
+                <h2>What Is Data Privacy?</h2>
+                <p>Data privacy is the idea that <strong>you</strong> get to decide what personal information is collected about you, who gets to see it, and how long it is kept. It is not just a legal term — it is something you practice every day, whether you realize it or not.</p>
+                <p>In the Philippines, this is backed by law. The <strong>Data Privacy Act of 2012 (Republic Act No. 10173)</strong> gives Filipinos rights over their personal information and requires organizations to handle it responsibly. The agency that enforces this law is the <strong>National Privacy Commission (NPC)</strong>.</p>
+            </div>
+        </section>
+
+        <!-- Why It Matters -->
+        <section class="why-matters">
+            <div class="container">
+                <h2>Why It Matters</h2>
+                <ul>
+                    <li>
+                        <strong>Identity theft is real.</strong> If someone steals your full name, birthday, and ID number, they can open accounts or take out loans in your name.
+                    </li>
+                    <li>
+                        <strong>Your data can outlive you.</strong> Photos, posts, and account details you share today can be used against you years later — in job applications, for instance.
+                    </li>
+                    <li>
+                        <strong>One weak password can compromise everything.</strong> Most people reuse passwords across accounts. If one site is breached, all the others using the same password are at risk.
+                    </li>
+                    <li>
+                        <strong>You have legal rights.</strong> Under RA 10173, you can ask an organization what it knows about you, correct it, or even ask for it to be deleted.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta">
+            <div class="container">
+                <p>Ready to learn more? Start with the basics.</p>
+                <a href="content.html" class="btn">Go to Understanding Data Privacy</a>
+            </div>
+        </section>
+
     </main>
+
+    <!-- FOOTER: Identifies the project and group members -->
+    <footer>
+        <div class="container">
+            <p><strong>Privacy Matters</strong> &mdash; Final Project, IT 111 Introduction to Computing</p>
+            <p>Topic: Data Privacy and Protection in the Digital Environment</p>
+            <p>Group Members: [Name 1], [Name 2], [Name 3]</p>
+            <p class="footer-small">Sources: National Privacy Commission (privacy.gov.ph) | Republic Act No. 10173 &mdash; Data Privacy Act of 2012</p>
+        </div>
+    </footer>
+
 </body>
 </html>

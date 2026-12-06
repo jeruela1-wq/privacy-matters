@@ -1,110 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Basic page setup -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Understanding Data Privacy</title>
+    <title>Privacy Matters | Understanding Data Privacy</title>
+    <!-- Link to our external CSS file -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- HEADER: Site title + Navigation bar -->
     <header>
-        <div class="logo">
-            <span>Privacy Matters</span>
-        </div>
+        <div class="site-title">Privacy Matters</div>
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="content.html">Understanding Data Privacy</a></li>
+                <li><a href="content.html" class="active">Understanding Data Privacy</a></li>
                 <li><a href="tips.html">Protect Your Privacy</a></li>
             </ul>
         </nav>
     </header>
 
+    <!-- MAIN CONTENT -->
     <main>
-        <section class="page-header">
+
+        <!-- Page title -->
+        <div class="page-banner">
             <div class="container">
                 <h2>Understanding Data Privacy</h2>
+                <p>Let's break down what data privacy actually means, what counts as personal data, the risks we face online, and what the law says about protecting our information.</p>
+            </div>
+        </div>
+
+        <!-- What is Data Privacy? -->
+        <section class="content-section">
+            <div class="container">
+                <h3>What Does "Data Privacy" Actually Mean?</h3>
+                <p>At its core, data privacy is about <strong>control</strong>. It answers a simple question: who gets to see your information, and what can they do with it? When you hand over your name, email, or ID to a website or app, you are trusting that organization to keep that information safe and use it only for the purpose you agreed to.</p>
+                <p>Privacy is not the same as secrecy. It does not mean hiding everything. It means making informed choices about what you share and with whom. For example, a school needs your student ID for enrollment, but a game app does not need your date of birth to let you play.</p>
             </div>
         </section>
 
-        <section class="content-section">
+        <!-- Examples of Personal Information -->
+        <section class="content-section alt-bg">
             <div class="container">
-                <h3>What is Data Privacy?</h3>
-                <p>Data privacy means controlling how your personal information is collected, used, and shared. It's about keeping your data safe and making sure only the right people can access it.</p>
+                <h3>What Counts as Personal Information?</h3>
+                <p>Personal information is anything that can identify you or be combined with other data to identify you. Here are the most common types:</p>
+                <ul class="data-list">
+                    <li><strong>Full name</strong> — the most basic identifier.</li>
+                    <li><strong>Email address</strong> — tied to nearly every account you have.</li>
+                    <li><strong>Phone number</strong> — used for two-factor authentication and contact.</li>
+                    <li><strong>Home address</strong> — your physical location.</li>
+                    <li><strong>Date of birth</strong> — often used for age verification.</li>
+                    <li><strong>Government-issued IDs</strong> — passport, UMID, driver's license, school ID.</li>
+                    <li><strong>Photos and videos</strong> — images you upload or are tagged in.</li>
+                    <li><strong>Financial details</strong> — bank account numbers, credit card information.</li>
+                </ul>
+                <p>Sensitive personal information (SPI) goes a step further. Under the Data Privacy Act, this includes health data, biometric data (like fingerprints and facial recognition templates), religious beliefs, and even political opinions. These categories get stronger legal protection because the damage of a breach is much greater.</p>
             </div>
         </section>
 
+        <!-- Common Online Privacy Risks -->
         <section class="content-section">
             <div class="container">
-                <h3>Examples of Personal Information</h3>
+                <h3>Common Privacy Risks You Might Face</h3>
+                <p>You do not need to be a hacker's target to have your data exposed. Most privacy incidents happen because of small, everyday mistakes. The most common ones are:</p>
+
+                <div class="risk-grid">
+                    <div class="risk-card">
+                        <h4>Phishing</h4>
+                        <p>Fake emails or text messages that look like they come from a bank, school, or government agency, asking you to click a link and enter your password. A single click can hand your credentials to a scammer.</p>
+                    </div>
+                    <div class="risk-card">
+                        <h4>Data Breaches</h4>
+                        <p>When a company's database is hacked, the personal information of thousands or millions of users can be leaked. Even if you did nothing wrong, your data can still end up for sale on the dark web.</p>
+                    </div>
+                    <div class="risk-card">
+                        <h4>Excessive App Permissions</h4>
+                        <p>You installed a calculator app, and now it has access to your camera, contacts, and location. Apps often request more permissions than they actually need, creating unnecessary data exposure.</p>
+                    </div>
+                    <div class="risk-card">
+                        <h4>Weak Passwords</h4>
+                        <p>Using "123456" or your birthday as a password across multiple sites means one data breach can unlock all of them. Password reuse is the number one cause of account takeovers.</p>
+                    </div>
+                    <div class="risk-card">
+                        <h4>Unsecured Public Wi-Fi</h4>
+                        <p>Free Wi-Fi at cafes or malls is convenient but often has no encryption. On an open network, anyone connected can potentially see what you are sending, including passwords and messages.</p>
+                    </div>
+                    <div class="risk-card">
+                        <h4>Oversharing on Social Media</h4>
+                        <p>Posting your location in real time, your home address in a profile bio, or your school's name and course can give cybercriminals enough information to impersonate you or even target you physically.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Misuse of Personal Data -->
+        <section class="content-section alt-bg">
+            <div class="container">
+                <h3>What Can Happen If Your Data Is Misused?</h3>
+                <p>When personal information falls into the wrong hands, the consequences can range from annoying to life-changing:</p>
                 <ul>
-                    <li><strong>Full name</strong> - Your first and last name</li>
-                    <li><strong>Email address</strong> - Used for accounts and communication</li>
-                    <li><strong>Phone number</strong> - For contacts and verification</li>
-                    <li><strong>Home address</strong> - Where you live</li>
-                    <li><strong>Date of birth</strong> - For age verification</li>
-                    <li><strong>Student ID number</strong> - School identification</li>
-                    <li><strong>Photos and videos</strong> - Images you share online</li>
+                    <li><strong>Identity theft:</strong> Someone creates a fake identity using your name and ID number to apply for loans or commit fraud.</li>
+                    <li><strong>Financial loss:</strong> Your bank account or e-wallet is drained because your credentials were stolen.</li>
+                    <li><strong>Online harassment:</strong> Your private information is posted publicly to shame or threaten you.</li>
+                    <li><strong>Targeted scams:</strong> With your name, school, and even your birthday, scammers can craft convincing messages that are much harder to spot.</li>
+                    <li><strong>Damage to reputation:</strong> Embarrassing or private content that was shared without consent can follow you for years.</li>
                 </ul>
             </div>
         </section>
 
+        <!-- Data Privacy Act of 2012 -->
         <section class="content-section">
             <div class="container">
-                <h3>Sensitive Information</h3>
-                <p>Some data is more sensitive and requires extra protection:</p>
+                <h3>The Data Privacy Act of 2012 (Republic Act No. 10173)</h3>
+                <p>The Data Privacy Act, or DPA, is the Philippines' main data protection law. It was signed into effect in 2012 and is enforced by the <strong>National Privacy Commission (NPC)</strong>, based in Quezon City.</p>
+
+                <p>The DPA is built on a few key principles that apply to every organization handling your data — from your school to the apps you use daily:</p>
+
                 <ul>
-                    <li>Financial information (bank account numbers, credit card details)</li>
-                    <li>Government-issued IDs (passport, driver's license)</li>
-                    <li>Login credentials (passwords, PINs)</li>
-                    <li>Health information</li>
-                    <li>Ethnic or religious affiliation</li>
+                    <li><strong>Notice:</strong> You must be informed, in a clear and understandable way, about what data is being collected and why.</li>
+                    <li><strong>Consent:</strong> You have the right to say no. Organizations must ask for your permission before processing your personal data.</li>
+                    <li><strong>Purpose Limitation:</strong> Data can only be used for the specific reason it was collected. A food delivery app cannot sell your address to a real estate company.</li>
+                    <li><strong>Data Protection:</strong> Organizations must use reasonable security measures to prevent loss, theft, or unauthorized access to your data.</li>
+                    <li><strong>Openness:</strong> You have the right to know what an organization holds about you and to request corrections or deletion.</li>
                 </ul>
+
+                <div class="callout">
+                    <p><strong>Did you know?</strong> Under the DPA, you can file a complaint with the National Privacy Commission if you believe your data was mishandled. The NPC's website, <a href="https://www.privacy.gov.ph/" target="_blank">privacy.gov.ph</a>, has a complaint form and publishes the latest circulars and guidelines.</p>
+                </div>
             </div>
         </section>
 
-        <section class="content-section">
+        <!-- Navigation to next page -->
+        <section class="cta">
             <div class="container">
-                <h3>Common Online Privacy Risks</h3>
-                <p>When you're online, your data can be at risk in several ways:</p>
-                <ul>
-                    <li><strong>Data breaches:</strong> Companies experiencing security incidents that expose user data</li>
-                    <li><strong>Phishing:</strong> Fake emails or messages trying to steal your information</li>
-                    <li><strong>Tracking:</strong> Websites monitoring your browsing habits</li>
-                    <li><strong>Malware:</strong> Harmful software that can steal data</li>
-                    <li><strong>Public Wi-Fi risks:</strong> Unsecured networks can intercept your data</li>
-                </ul>
+                <p>Now that you know the risks, here are practical things you can do starting today.</p>
+                <a href="tips.html" class="btn">Go to Protect Your Privacy</a>
             </div>
         </section>
 
-        <section class="content-section">
-            <div class="container">
-                <h3>Misuse of Personal Data</h3>
-                <p>When personal information falls into the wrong hands, it can be used for:</p>
-                <ul>
-                    <li>Identity theft</li>
-                    <li>Unauthorized account access</li>
-                    <li>Targeted scams and fraud</li>
-                    <li>Unwanted advertising and profiling</li>
-                    <li>Harassment or stalking</li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="content-section">
-            <div class="container">
-                <h3>Philippine Data Privacy Act of 2012 (RA 10173)</h3>
-                <p>The Data Privacy Act of 2012 (Republic Act No. 10173) is the Philippines' main data protection law. It establishes the <strong>National Privacy Commission (NPC)</strong> to oversee data privacy and protect citizens' personal information. The law requires organizations to:</p>
-                <ul>
-                    <li>Collect only necessary data</li>
-                    <li>Secure personal information from unauthorized access</li>
-                    <li>Inform individuals about data collection</li>
-                    <li>Give individuals rights over their personal data</li>
-                    <li>Report data breaches to the NPC</li>
-                </ul>
-                <p>As students, understanding this law helps us know our rights and responsibilities when sharing information online.</p>
-            </div>
-        </section>
     </main>
+
+    <!-- FOOTER: Identifies the project and group members -->
+    <footer>
+        <div class="container">
+            <p><strong>Privacy Matters</strong> &mdash; Final Project, IT 111 Introduction to Computing</p>
+            <p>Topic: Data Privacy and Protection in the Digital Environment</p>
+            <p>Group Members: [Name 1], [Name 2], [Name 3]</p>
+            <p class="footer-small">Sources: National Privacy Commission (privacy.gov.ph) | Republic Act No. 10173 &mdash; Data Privacy Act of 2012</p>
+        </div>
+    </footer>
+
 </body>
 </html>
