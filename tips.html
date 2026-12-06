@@ -15,7 +15,17 @@
 
     <!-- HEADER: site title + navigation menu (sticky, stays on top) -->
     <header>
-        <div class="site-title">Privacy Matters</div>
+        <div class="site-title">
+            <!-- Small shield logo, drawn in code so no image file is needed -->
+            <svg viewBox="0 0 100 100" role="img" aria-label="Privacy Matters shield logo">
+                <path d="M50 8 L88 22 V54 C88 76 71 90 50 96 C29 90 12 76 12 54 V22 Z" fill="#EAF3FA"/>
+                <rect x="37" y="46" width="26" height="22" rx="4" fill="#193B63"/>
+                <path d="M43 46 V38 a7 7 0 0 1 14 0 V46" fill="none" stroke="#193B63" stroke-width="4"/>
+                <circle cx="50" cy="55" r="3" fill="#EAF3FA"/>
+                <rect x="48.5" y="55" width="3" height="7" fill="#EAF3FA"/>
+            </svg>
+            Privacy Matters
+        </div>
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -34,6 +44,15 @@
                 <h2>Protect Your Privacy</h2>
                 <p>Small habits make a big difference. These are practical, everyday steps you can start using today to keep your information safe.</p>
             </div>
+            <!-- A faint padlock decoration on the right side of the banner,
+                 drawn in code so no image file is needed. It is hidden
+                 on small phones. -->
+            <svg class="banner-lock" viewBox="0 0 24 24" fill="#EAF3FA" aria-hidden="true">
+                <rect x="4" y="10" width="16" height="12" rx="2"></rect>
+                <path d="M7 10V7a5 5 0 0 1 10 0v3h-2V7a3 3 0 0 0-6 0v3H7z"></path>
+                <circle cx="12" cy="14.5" r="1.5" fill="#193B63"></circle>
+                <rect x="11.25" y="14.5" width="1.5" height="4" fill="#193B63"></rect>
+            </svg>
         </div>
 
         <!-- THE FIVE MAIN TIPS AS CARDS -->

@@ -88,6 +88,16 @@ header nav {
     letter-spacing: 0.5px;
 }
 
+/* The small shield logo that sits next to the site title.
+   The logo is drawn in code (SVG) in each HTML file, so no
+   image file is needed. */
+.site-title svg {
+    width: 32px;
+    height: 32px;
+    vertical-align: -6px;
+    margin-right: 0.55rem;
+}
+
 nav {
     margin-left: 2rem;
 }
@@ -218,6 +228,22 @@ nav ul li a.active {
     color: var(--white);
     padding: 3rem 1.5rem;
     text-align: center;
+    position: relative;  /* lets the padlock sit inside the banner */
+    overflow: hidden;
+}
+
+/* A big, faint padlock on the right side of the banner.
+   It is drawn in code (SVG) and set to low opacity so it
+   looks like a soft background decoration. */
+.page-banner .banner-lock {
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 140px;
+    height: 140px;
+    opacity: 0.16;
+    pointer-events: none;  /* the padlock never blocks clicks */
 }
 
 .page-banner h2 {
@@ -598,6 +624,11 @@ footer .footer-small {
 
     .page-banner h2 {
         font-size: 1.7rem;
+    }
+
+    /* Hide the big padlock on small phones so the text stays clean */
+    .page-banner .banner-lock {
+        display: none;
     }
 
     section h3 {
