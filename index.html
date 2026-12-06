@@ -5,12 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Matters | Home</title>
-    <!-- Link to our external CSS file (no inline or internal styles allowed) -->
+    <!-- A friendly, readable font from Google Fonts (with Arial as fallback) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Our shared external stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: Site title + Navigation bar -->
+    <!-- HEADER: site title + navigation menu (sticky, stays on top) -->
     <header>
         <div class="site-title">Privacy Matters</div>
         <nav>
@@ -25,64 +28,91 @@
     <!-- MAIN CONTENT -->
     <main>
 
-        <!-- Hero / Welcome Section -->
+        <!-- HERO: a big, friendly banner with the tagline and a shield illustration -->
         <section class="hero">
             <div class="container">
-                <h1>Your Information. Your Responsibility.</h1>
-                <p>A student-made guide to understanding and protecting your data privacy in the digital environment.</p>
+                <div class="hero-text">
+                    <span class="hero-eyebrow">Data Privacy, Explained</span>
+                    <h1>Your Information. Your Responsibility.</h1>
+                    <p>A simple, student-made guide to understanding your data, spotting online privacy risks, and staying safe in the digital world.</p>
+                    <a href="content.html" class="btn">Learn More</a>
+                    <a href="tips.html" class="btn btn-light">Jump to Tips</a>
+                </div>
+
+                <!-- A simple shield drawing made with SVG (no image file needed).
+                     alt text is explained in the comment above. -->
+                <div class="hero-art">
+                    <svg width="260" height="260" viewBox="0 0 260 260" role="img" aria-label="A blue shield with a padlock, representing data privacy and protection">
+                        <circle cx="130" cy="130" r="120" fill="#FFFFFF" opacity="0.15"/>
+                        <path d="M130 30 L215 62 V130 C215 185 178 222 130 240 C82 222 45 185 45 130 V62 Z"
+                              fill="#193B63" stroke="#2D6BA8" stroke-width="4"/>
+                        <!-- padlock -->
+                        <rect x="105" y="120" width="50" height="42" rx="8" fill="#EAF3FA"/>
+                        <path d="M115 120 V105 a15 15 0 0 1 30 0 V120" fill="none" stroke="#EAF3FA" stroke-width="6"/>
+                        <circle cx="130" cy="138" r="6" fill="#193B63"/>
+                        <rect x="127" y="138" width="6" height="14" fill="#193B63"/>
+                    </svg>
+                </div>
             </div>
         </section>
 
-        <!-- Introduction -->
-        <section class="intro">
+        <!-- WELCOME / INTRODUCTION -->
+        <section class="content-section">
             <div class="container">
-                <h2>Welcome</h2>
-                <p>Every time you browse the web, post on social media, download an app, or make an online purchase, your personal information is being collected and processed. Most of us do this without thinking about who sees our data, what they do with it, or how it is kept safe.</p>
-                <p><strong>Privacy Matters</strong> is a small educational website we built for our IT 111 final project. It explains the basics of data privacy in simple language, shows you where your information is at risk, and gives you practical tips you can start using today. No technical background needed — just a willingness to be more careful online.</p>
+                <h3>Welcome to Privacy Matters</h3>
+                <p>Every time you browse the web, post on social media, download an app, or make an online purchase, your personal information is being collected and used. Most of us do this without stopping to think about who can see it, how it is protected, or what could go wrong.</p>
+                <p><strong>Privacy Matters</strong> is a small educational website we built for our IT 111 final project. It explains data privacy in plain language, shows you the everyday risks, and gives you practical habits you can start using today. No technical background needed.</p>
             </div>
         </section>
 
-        <!-- What is Data Privacy? (short overview) -->
-        <section class="info-box">
+        <!-- THREE SIMPLE CARDS: a quick look at what the site covers -->
+        <section class="content-section">
             <div class="container">
-                <h2>What Is Data Privacy?</h2>
-                <p>Data privacy is the idea that <strong>you</strong> get to decide what personal information is collected about you, who gets to see it, and how long it is kept. It is not just a legal term — it is something you practice every day, whether you realize it or not.</p>
-                <p>In the Philippines, this is backed by law. The <strong>Data Privacy Act of 2012 (Republic Act No. 10173)</strong> gives Filipinos rights over their personal information and requires organizations to handle it responsibly. The agency that enforces this law is the <strong>National Privacy Commission (NPC)</strong>.</p>
+                <h3>What You Will Learn</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <span class="icon">🔒</span>
+                        <h4>What Data Privacy Is</h4>
+                        <p>Understand the basics, learn what counts as personal information, and why it matters.</p>
+                    </div>
+                    <div class="card">
+                        <span class="icon">⚠️</span>
+                        <h4>Common Online Risks</h4>
+                        <p>Recognize phishing, weak passwords, and the ways your data can be misused.</p>
+                    </div>
+                    <div class="card">
+                        <span class="icon">🛡️</span>
+                        <h4>How to Stay Safe</h4>
+                        <p>Learn simple, practical habits to protect your information online every day.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Why It Matters -->
-        <section class="why-matters">
+        <!-- WHY IT MATTERS (short list) -->
+        <section class="content-section alt-bg">
             <div class="container">
-                <h2>Why It Matters</h2>
+                <h3>Why It Matters</h3>
                 <ul>
-                    <li>
-                        <strong>Identity theft is real.</strong> If someone steals your full name, birthday, and ID number, they can open accounts or take out loans in your name.
-                    </li>
-                    <li>
-                        <strong>Your data can outlive you.</strong> Photos, posts, and account details you share today can be used against you years later — in job applications, for instance.
-                    </li>
-                    <li>
-                        <strong>One weak password can compromise everything.</strong> Most people reuse passwords across accounts. If one site is breached, all the others using the same password are at risk.
-                    </li>
-                    <li>
-                        <strong>You have legal rights.</strong> Under RA 10173, you can ask an organization what it knows about you, correct it, or even ask for it to be deleted.
-                    </li>
+                    <li><strong>Identity theft is real.</strong> If someone steals your name, birthday, and ID, they can open accounts in your name.</li>
+                    <li><strong>Your data outlives you.</strong> Old posts and photos can affect you in job interviews years later.</li>
+                    <li><strong>One weak password can compromise everything.</strong> Reusing passwords means one breach can unlock all your accounts.</li>
+                    <li><strong>You have legal rights.</strong> Under the Data Privacy Act of 2012, you can ask to see, correct, or delete your data.</li>
                 </ul>
             </div>
         </section>
 
-        <!-- Call to Action -->
+        <!-- CALL TO ACTION: leads to the next page -->
         <section class="cta">
             <div class="container">
-                <p>Ready to learn more? Start with the basics.</p>
-                <a href="content.html" class="btn">Go to Understanding Data Privacy</a>
+                <p>Ready to learn the basics?</p>
+                <a href="content.html" class="btn btn-light">Go to Understanding Data Privacy</a>
             </div>
         </section>
 
     </main>
 
-    <!-- FOOTER: Identifies the project and group members -->
+    <!-- FOOTER: identifies the project and group members -->
     <footer>
         <div class="container">
             <p><strong>Privacy Matters</strong> &mdash; Final Project, IT 111 Introduction to Computing</p>

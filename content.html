@@ -5,12 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Matters | Understanding Data Privacy</title>
-    <!-- Link to our external CSS file -->
+    <!-- A friendly, readable font from Google Fonts (with Arial as fallback) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Our shared external stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: Site title + Navigation bar -->
+    <!-- HEADER: site title + navigation menu (sticky, stays on top) -->
     <header>
         <div class="site-title">Privacy Matters</div>
         <nav>
@@ -25,7 +28,7 @@
     <!-- MAIN CONTENT -->
     <main>
 
-        <!-- Page title -->
+        <!-- Page title band -->
         <div class="page-banner">
             <div class="container">
                 <h2>Understanding Data Privacy</h2>
@@ -33,71 +36,86 @@
             </div>
         </div>
 
-        <!-- What is Data Privacy? -->
-        <section class="content-section">
+        <!-- Section: What is Data Privacy? -->
+        <section class="content-section" id="what-is-privacy">
             <div class="container">
-                <h3>What Does "Data Privacy" Actually Mean?</h3>
+                <h3>What Does &ldquo;Data Privacy&rdquo; Actually Mean?</h3>
                 <p>At its core, data privacy is about <strong>control</strong>. It answers a simple question: who gets to see your information, and what can they do with it? When you hand over your name, email, or ID to a website or app, you are trusting that organization to keep that information safe and use it only for the purpose you agreed to.</p>
                 <p>Privacy is not the same as secrecy. It does not mean hiding everything. It means making informed choices about what you share and with whom. For example, a school needs your student ID for enrollment, but a game app does not need your date of birth to let you play.</p>
+                <div class="explore-wrap">
+                    <a class="explore" href="tips.html">Explore practical ways to practice it &rarr;</a>
+                </div>
             </div>
         </section>
 
-        <!-- Examples of Personal Information -->
-        <section class="content-section alt-bg">
+        <!-- Section: What Counts as Personal Information? -->
+        <section class="content-section alt-bg" id="personal-info">
             <div class="container">
                 <h3>What Counts as Personal Information?</h3>
                 <p>Personal information is anything that can identify you or be combined with other data to identify you. Here are the most common types:</p>
                 <ul class="data-list">
-                    <li><strong>Full name</strong> — the most basic identifier.</li>
-                    <li><strong>Email address</strong> — tied to nearly every account you have.</li>
-                    <li><strong>Phone number</strong> — used for two-factor authentication and contact.</li>
-                    <li><strong>Home address</strong> — your physical location.</li>
-                    <li><strong>Date of birth</strong> — often used for age verification.</li>
-                    <li><strong>Government-issued IDs</strong> — passport, UMID, driver's license, school ID.</li>
-                    <li><strong>Photos and videos</strong> — images you upload or are tagged in.</li>
-                    <li><strong>Financial details</strong> — bank account numbers, credit card information.</li>
+                    <li><strong>Full name</strong> &mdash; the most basic identifier.</li>
+                    <li><strong>Email address</strong> &mdash; tied to nearly every account you have.</li>
+                    <li><strong>Phone number</strong> &mdash; used for two-factor authentication.</li>
+                    <li><strong>Home address</strong> &mdash; your physical location.</li>
+                    <li><strong>Date of birth</strong> &mdash; often used for age verification.</li>
+                    <li><strong>Government-issued IDs</strong> &mdash; passport, UMID, driver's license.</li>
+                    <li><strong>Photos and videos</strong> &mdash; images you upload or are tagged in.</li>
+                    <li><strong>Financial details</strong> &mdash; bank account or card numbers.</li>
                 </ul>
                 <p>Sensitive personal information (SPI) goes a step further. Under the Data Privacy Act, this includes health data, biometric data (like fingerprints and facial recognition templates), religious beliefs, and even political opinions. These categories get stronger legal protection because the damage of a breach is much greater.</p>
+                <div class="explore-wrap">
+                    <a class="explore" href="https://www.privacy.gov.ph/" target="_blank">Explore the NPC&rsquo;s full definitions &rarr;</a>
+                </div>
             </div>
         </section>
 
-        <!-- Common Online Privacy Risks -->
-        <section class="content-section">
+        <!-- Section: Common Privacy Risks -->
+        <section class="content-section" id="risks">
             <div class="container">
                 <h3>Common Privacy Risks You Might Face</h3>
                 <p>You do not need to be a hacker's target to have your data exposed. Most privacy incidents happen because of small, everyday mistakes. The most common ones are:</p>
 
                 <div class="risk-grid">
                     <div class="risk-card">
+                        <span class="icon">📧</span>
                         <h4>Phishing</h4>
-                        <p>Fake emails or text messages that look like they come from a bank, school, or government agency, asking you to click a link and enter your password. A single click can hand your credentials to a scammer.</p>
+                        <p>Fake emails or texts that look like they come from a bank, school, or government agency, asking you to click a link and enter your password. A single click can hand your credentials to a scammer.</p>
                     </div>
                     <div class="risk-card">
+                        <span class="icon">📉</span>
                         <h4>Data Breaches</h4>
-                        <p>When a company's database is hacked, the personal information of thousands or millions of users can be leaked. Even if you did nothing wrong, your data can still end up for sale on the dark web.</p>
+                        <p>When a company's database is hacked, the personal information of thousands of users can be leaked. Even if you did nothing wrong, your data can still end up for sale online.</p>
                     </div>
                     <div class="risk-card">
+                        <span class="icon">📱</span>
                         <h4>Excessive App Permissions</h4>
-                        <p>You installed a calculator app, and now it has access to your camera, contacts, and location. Apps often request more permissions than they actually need, creating unnecessary data exposure.</p>
+                        <p>You installed a calculator app, and now it has access to your camera, contacts, and location. Apps often request more permissions than they actually need.</p>
                     </div>
                     <div class="risk-card">
+                        <span class="icon">🔑</span>
                         <h4>Weak Passwords</h4>
-                        <p>Using "123456" or your birthday as a password across multiple sites means one data breach can unlock all of them. Password reuse is the number one cause of account takeovers.</p>
+                        <p>Using &ldquo;123456&rdquo; or your birthday as a password across many sites means one data breach can unlock all of them.</p>
                     </div>
                     <div class="risk-card">
+                        <span class="icon">📶</span>
                         <h4>Unsecured Public Wi-Fi</h4>
-                        <p>Free Wi-Fi at cafes or malls is convenient but often has no encryption. On an open network, anyone connected can potentially see what you are sending, including passwords and messages.</p>
+                        <p>Free Wi-Fi at cafes or malls is convenient but often has no encryption, so others on the network can potentially see what you are sending.</p>
                     </div>
                     <div class="risk-card">
+                        <span class="icon">📍</span>
                         <h4>Oversharing on Social Media</h4>
-                        <p>Posting your location in real time, your home address in a profile bio, or your school's name and course can give cybercriminals enough information to impersonate you or even target you physically.</p>
+                        <p>Posting your location in real time or your address in your bio can give cybercriminals enough to impersonate or target you.</p>
                     </div>
+                </div>
+                <div class="explore-wrap">
+                    <a class="explore" href="https://staysafeonline.org/data-breach/" target="_blank">Explore a real data breach example &rarr;</a>
                 </div>
             </div>
         </section>
 
-        <!-- Misuse of Personal Data -->
-        <section class="content-section alt-bg">
+        <!-- Section: Misuse of Personal Data -->
+        <section class="content-section alt-bg" id="misuse">
             <div class="container">
                 <h3>What Can Happen If Your Data Is Misused?</h3>
                 <p>When personal information falls into the wrong hands, the consequences can range from annoying to life-changing:</p>
@@ -105,19 +123,22 @@
                     <li><strong>Identity theft:</strong> Someone creates a fake identity using your name and ID number to apply for loans or commit fraud.</li>
                     <li><strong>Financial loss:</strong> Your bank account or e-wallet is drained because your credentials were stolen.</li>
                     <li><strong>Online harassment:</strong> Your private information is posted publicly to shame or threaten you.</li>
-                    <li><strong>Targeted scams:</strong> With your name, school, and even your birthday, scammers can craft convincing messages that are much harder to spot.</li>
+                    <li><strong>Targeted scams:</strong> With your name, school, and even your birthday, scammers can craft convincing messages that are hard to spot.</li>
                     <li><strong>Damage to reputation:</strong> Embarrassing or private content that was shared without consent can follow you for years.</li>
                 </ul>
+                <div class="explore-wrap">
+                    <a class="explore" href="https://www.getsafeonline.org/" target="_blank">Explore identity-theft prevention tips &rarr;</a>
+                </div>
             </div>
         </section>
 
-        <!-- Data Privacy Act of 2012 -->
-        <section class="content-section">
+        <!-- Section: Data Privacy Act of 2012 -->
+        <section class="content-section" id="dpa">
             <div class="container">
                 <h3>The Data Privacy Act of 2012 (Republic Act No. 10173)</h3>
                 <p>The Data Privacy Act, or DPA, is the Philippines' main data protection law. It was signed into effect in 2012 and is enforced by the <strong>National Privacy Commission (NPC)</strong>, based in Quezon City.</p>
 
-                <p>The DPA is built on a few key principles that apply to every organization handling your data — from your school to the apps you use daily:</p>
+                <p>The DPA is built on a few key principles that apply to every organization handling your data &mdash; from your school to the apps you use daily:</p>
 
                 <ul>
                     <li><strong>Notice:</strong> You must be informed, in a clear and understandable way, about what data is being collected and why.</li>
@@ -130,6 +151,9 @@
                 <div class="callout">
                     <p><strong>Did you know?</strong> Under the DPA, you can file a complaint with the National Privacy Commission if you believe your data was mishandled. The NPC's website, <a href="https://www.privacy.gov.ph/" target="_blank">privacy.gov.ph</a>, has a complaint form and publishes the latest circulars and guidelines.</p>
                 </div>
+                <div class="explore-wrap">
+                    <a class="explore" href="https://www.privacy.gov.ph/about-the-law" target="_blank">Explore the full Data Privacy Act &rarr;</a>
+                </div>
             </div>
         </section>
 
@@ -137,13 +161,13 @@
         <section class="cta">
             <div class="container">
                 <p>Now that you know the risks, here are practical things you can do starting today.</p>
-                <a href="tips.html" class="btn">Go to Protect Your Privacy</a>
+                <a href="tips.html" class="btn btn-light">Go to Protect Your Privacy</a>
             </div>
         </section>
 
     </main>
 
-    <!-- FOOTER: Identifies the project and group members -->
+    <!-- FOOTER: identifies the project and group members -->
     <footer>
         <div class="container">
             <p><strong>Privacy Matters</strong> &mdash; Final Project, IT 111 Introduction to Computing</p>

@@ -5,12 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Matters | Protect Your Privacy</title>
-    <!-- Link to our external CSS file -->
+    <!-- A friendly, readable font from Google Fonts (with Arial as fallback) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Our shared external stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: Site title + Navigation bar -->
+    <!-- HEADER: site title + navigation menu (sticky, stays on top) -->
     <header>
         <div class="site-title">Privacy Matters</div>
         <nav>
@@ -25,7 +28,7 @@
     <!-- MAIN CONTENT -->
     <main>
 
-        <!-- Page title -->
+        <!-- Page title band -->
         <div class="page-banner">
             <div class="container">
                 <h2>Protect Your Privacy</h2>
@@ -33,80 +36,135 @@
             </div>
         </div>
 
-        <!-- Tip 1: Strong Passwords -->
+        <!-- THE FIVE MAIN TIPS AS CARDS -->
         <section class="content-section">
             <div class="container">
+                <h3>Practical Safety Tips</h3>
+                <p>Five simple habits that cover most of what you need to stay safe online.</p>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <span class="icon">🔑</span>
+                        <h4>Create Strong Passwords</h4>
+                        <ul>
+                            <li>Make it at least 12 characters long.</li>
+                            <li>Use a different password for every account.</li>
+                            <li>Turn on two-factor authentication (2FA).</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <span class="icon">📧</span>
+                        <h4>Avoid Suspicious Links</h4>
+                        <ul>
+                            <li>Do not click links in unexpected messages.</li>
+                            <li>Watch out for urgent or threatening tone.</li>
+                            <li>Double-check the sender&rsquo;s email address.</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <span class="icon">📱</span>
+                        <h4>Check App Permissions</h4>
+                        <ul>
+                            <li>Ask: does this app really need that access?</li>
+                            <li>Review permissions under your phone settings.</li>
+                            <li>Remove permissions you no longer use.</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <span class="icon">👥</span>
+                        <h4>Safe Social Media Habits</h4>
+                        <ul>
+                            <li>Think before you post personal details.</li>
+                            <li>Keep your profile on &ldquo;Friends Only.&rdquo;</li>
+                            <li>Verify strangers before accepting requests.</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <span class="icon">🌐</span>
+                        <h4>Browse Securely</h4>
+                        <ul>
+                            <li>Look for the padlock (&ldquo;https://&rdquo;) before entering info.</li>
+                            <li>Keep your browser and system updated.</li>
+                            <li>Log out when using shared or public devices.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DETAILED TIP: Strong Passwords -->
+        <section class="content-section alt-bg">
+            <div class="container">
                 <h3>1. Create Strong Passwords</h3>
-                <p>Your password is the first lock on every account. A weak one means a determined attacker can break in in minutes.</p>
+                <p>Your password is the first lock on every account. A weak one means a determined attacker can break in within minutes.</p>
                 <ul>
-                    <li><strong>Make it long:</strong> Aim for at least 12 characters. Length beats complexity — a long passphrases like "correct horse battery staple" is harder to crack than "X7k#m2" that looks random but is short.</li>
-                    <li><strong>Never reuse passwords.</strong> If one site is breached, all your other accounts with the same password are at risk. A free password manager (like Bitwarden or your phone's built-in one) can remember them for you.</li>
+                    <li><strong>Make it long.</strong> Aim for at least 12 characters. Length beats complexity &mdash; a long passphrase like &ldquo;correct-horse-battery-staple&rdquo; is harder to crack than a short random string.</li>
+                    <li><strong>Never reuse passwords.</strong> If one site is breached, all your other accounts using the same password are at risk. A free password manager (like Bitwarden or your phone&rsquo;s built-in one) can remember them for you.</li>
                     <li><strong>Turn on two-factor authentication (2FA).</strong> Even if someone gets your password, they still need your phone or an authenticator app to log in.</li>
                 </ul>
             </div>
         </section>
 
-        <!-- Tip 2: Avoid Suspicious Links -->
-        <section class="content-section alt-bg">
+        <!-- DETAILED TIP: Suspicious Links -->
+        <section class="content-section">
             <div class="container">
                 <h3>2. Be Careful With Links and Attachments</h3>
                 <p>Phishing is the most common way personal data gets stolen. Here is how to protect yourself:</p>
                 <ul>
-                    <li><strong>Hover before you click.</strong> On a computer, hold your cursor over a link to see the real destination in the bottom-left corner of the browser. If it says "facebook.com" but the URL is "fb-secure-login.xyz," do not click it.</li>
-                    <li><strong>Be suspicious of urgency.</strong> "Your account will be deleted in 24 hours! Click here now!" is a classic scare tactic. Legitimate organizations give you time to act.</li>
-                    <li><strong>Check the sender.</strong> A message from "no-reply@randomdomain123.net" claiming to be from your bank is not from your bank.</li>
-                    <li><strong>Do not open unexpected attachments.</strong> If you were not expecting a file, delete it. When in doubt, ask the sender to confirm.</li>
+                    <li><strong>Hover before you click.</strong> On a computer, hold your cursor over a link to see the real destination. If it says &ldquo;facebook.com&rdquo; but the URL is something else, do not click it.</li>
+                    <li><strong>Be suspicious of urgency.</strong> &ldquo;Your account will be deleted in 24 hours! Click now!&rdquo; is a classic scare tactic. Legitimate organizations give you time.</li>
+                    <li><strong>Check the sender.</strong> A message from &ldquo;no-reply@randomdomain123.net&rdquo; claiming to be your bank is not from your bank.</li>
+                    <li><strong>Do not open unexpected attachments.</strong> If you were not expecting a file, delete it.</li>
                 </ul>
             </div>
         </section>
 
-        <!-- Tip 3: Check App Permissions -->
-        <section class="content-section">
+        <!-- DETAILED TIP: App Permissions -->
+        <section class="content-section alt-bg">
             <div class="container">
                 <h3>3. Review App Permissions Regularly</h3>
                 <p>Every app you install asks for permissions. Read them before you install, and review them after.</p>
                 <ul>
-                    <li><strong>Ask "does this need it?"</strong> A flashlight app does not need access to your contacts or location. If a permission does not make sense for what the app does, deny it.</li>
-                    <li><strong>Check your settings.</strong> On your phone, go to Settings and find the "Privacy" or "App Permissions" section. You can see exactly which apps have access to your camera, microphone, location, and contacts, and you can revoke any of them.</li>
-                    <li><strong>Use your phone less on public Wi-Fi.</strong> If you must, avoid logging into accounts or doing banking on open networks.</li>
+                    <li><strong>Ask &ldquo;does this need it?&rdquo;</strong> A flashlight app does not need access to your contacts or location. If a permission does not make sense, deny it.</li>
+                    <li><strong>Check your settings.</strong> Go to Settings and find the &ldquo;Privacy&rdquo; or &ldquo;App Permissions&rdquo; section. You can see exactly which apps have access to your camera, microphone, location, and contacts &mdash; and revoke any of them.</li>
+                    <li><strong>Use public Wi-Fi carefully.</strong> If you must use it, avoid logging into accounts or doing banking on open networks.</li>
                 </ul>
             </div>
         </section>
 
-        <!-- Tip 4: Safe Social Media Habits -->
-        <section class="content-section alt-bg">
+        <!-- DETAILED TIP: Social Media -->
+        <section class="content-section">
             <div class="container">
                 <h3>4. Practice Safe Social Media Habits</h3>
                 <p>Your social media profile is a public window into your life. The more you show, the more a stranger has to work with.</p>
                 <ul>
-                    <li><strong>Think before you post.</strong> Would you be comfortable with this photo, caption, or personal detail appearing on a college application in three years? If not, maybe do not post it.</li>
-                    <li><strong>Avoid real-time location sharing.</strong> Posting "just left for the airport" with a photo of your gate gives someone a window of time where your home is unoccupied.</li>
-                    <li><strong>Review your privacy settings.</strong> On Facebook and other platforms, set your profile to "Friends Only" by default and check who can see your past posts.</li>
-                    <li><strong>Be careful with friend requests.</strong> A stranger claiming to be "a mutual friend" who looks unfamiliar may be a fake account. Verify before accepting.</li>
-                    <li><strong>Use a display name, not your full legal name + birthday.</strong> The more identifying details on your public profile, the easier it is for someone to piece together who you are.</li>
+                    <li><strong>Think before you post.</strong> Would you be comfortable with this photo appearing on a college application in three years?</li>
+                    <li><strong>Avoid real-time location sharing.</strong> Posting &ldquo;just left for the airport&rdquo; tells others when your home is unoccupied.</li>
+                    <li><strong>Review your privacy settings.</strong> Set your profile to &ldquo;Friends Only&rdquo; by default and check who can see your past posts.</li>
+                    <li><strong>Be careful with friend requests.</strong> A stranger who looks unfamiliar may be a fake account. Verify before accepting.</li>
+                    <li><strong>Use a display name, not your full legal name plus birthday.</strong> The more identifying details on your profile, the easier it is to piece together who you are.</li>
                 </ul>
             </div>
         </section>
 
-        <!-- Tip 5: Browse Securely -->
-        <section class="content-section">
+        <!-- DETAILED TIP: Browse Securely -->
+        <section class="content-section alt-bg">
             <div class="container">
                 <h3>5. Browse Securely</h3>
                 <p>Your browser is your front line when you are online. A few small habits make a big difference:</p>
                 <ul>
-                    <li><strong>Look for the lock icon.</strong> When entering any personal information — a password, bank details, or delivery address — make sure the address bar shows <code>https://</code> and a padlock. Plain <code>http://</code> means your data is traveling in clear text.</li>
-                    <li><strong>Keep your browser and operating system updated.</strong> Updates close security holes that attackers actively exploit. Do not delay these for weeks.</li>
-                    <li><strong>Log out when using shared or public devices.</strong> Library computers, the school's computer lab, a friend's phone — always log out before you leave.</li>
-                    <li><strong>Be wary of "free" downloads.</strong> That cracked game or movie app probably comes bundled with adware or worse. Use official app stores when possible.</li>
+                    <li><strong>Look for the lock icon.</strong> Before entering any personal information, make sure the address bar shows <code>https://</code> and a padlock. Plain <code>http://</code> means your data travels in plain text.</li>
+                    <li><strong>Keep software updated.</strong> Updates close security holes that attackers actively exploit.</li>
+                    <li><strong>Log out on shared or public devices.</strong> Library computers, the school computer lab, a friend&rsquo;s phone &mdash; always log out before you leave.</li>
+                    <li><strong>Be wary of &ldquo;free&rdquo; downloads.</strong> Cracked apps and games often come bundled with adware. Use official app stores when possible.</li>
                 </ul>
             </div>
         </section>
 
-        <!-- Quick Checklist -->
-        <section class="content-section alt-bg">
+        <!-- QUICK DAILY CHECKLIST -->
+        <section class="content-section">
             <div class="container">
                 <h3>Quick Daily Checklist</h3>
-                <p>Try to make these a habit. They each take less than a minute:</p>
+                <p>Try to make these a habit. Each takes less than a minute:</p>
                 <ul class="checklist">
                     <li>Use a unique, strong password for every account (or use a password manager).</li>
                     <li>Have 2FA turned on for email, social media, and banking.</li>
@@ -118,32 +176,32 @@
             </div>
         </section>
 
-        <!-- References -->
-        <section class="content-section">
+        <!-- REFERENCES -->
+        <section class="content-section alt-bg">
             <div class="container">
                 <h3>References and Further Reading</h3>
                 <p>For more details on any of the topics on this site, the following are reliable starting points:</p>
                 <ul>
                     <li>National Privacy Commission of the Philippines &mdash; <a href="https://www.privacy.gov.ph/" target="_blank">privacy.gov.ph</a> (official DPA guidelines, complaint form, and circulars)</li>
-                    <li>Republic Act No. 10173 &mdash; The Data Privacy Act of 2012 (full text available at the NPC website and the Office of the Official Gazette)</li>
-                    <li>NPC Advisory No. 2016-01 on "Privacy Tips for Social Media" &mdash; <a href="https://www.privacy.gov.ph/" target="_blank">privacy.gov.ph</a></li>
-                    <li>Get Safe Online (U.S. Cybersecurity and Infrastructure Security Agency) &mdash; <a href="https://www.getsafeonline.org/" target="_blank">getsafeonline.org</a></li>
+                    <li>Republic Act No. 10173 &mdash; The Data Privacy Act of 2012 (full text available at the NPC website and the Official Gazette)</li>
+                    <li>NPC Privacy Tips for Social Media &mdash; <a href="https://www.privacy.gov.ph/" target="_blank">privacy.gov.ph</a></li>
+                    <li>Get Safe Online (CISA) &mdash; <a href="https://www.getsafeonline.org/" target="_blank">getsafeonline.org</a></li>
                     <li>Stay Safe Online (National Cyber Security Alliance) &mdash; <a href="https://staysafeonline.org/" target="_blank">staysafeonline.org</a></li>
                 </ul>
             </div>
         </section>
 
-        <!-- Back to home -->
+        <!-- BACK TO HOME -->
         <section class="cta">
             <div class="container">
                 <p>Thank you for reading. Protect your data &mdash; it is your responsibility.</p>
-                <a href="index.html" class="btn">Back to Home</a>
+                <a href="index.html" class="btn btn-light">Back to Home</a>
             </div>
         </section>
 
     </main>
 
-    <!-- FOOTER: Identifies the project and group members -->
+    <!-- FOOTER: identifies the project and group members -->
     <footer>
         <div class="container">
             <p><strong>Privacy Matters</strong> &mdash; Final Project, IT 111 Introduction to Computing</p>
